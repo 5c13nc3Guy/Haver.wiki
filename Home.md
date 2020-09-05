@@ -3,11 +3,9 @@
 <h1>Haver Wiki for software specifications</h1>
 [Haver](haver.scot)
 
-Welcome to the Haver wiki!
+Welcome to Haver - the design agency.
 
-Quick navigation
-About Snowplow	Project & Community	Setup Guide	Technical Documentation
-			
-About Snowplow	Project & Community	Setup Guide	Technical Documentation
-Introducing Snowplow - why we built it and what it does	About the open-source project, our community and how to contribute	A step-by-step guide to running Snowplow	Detailed technical documentation on Snowplow and its six sub-systems
+This wiki is the main source of documentation for developers working with (or contributing to) the Haver project. If this is your first time hearing about Haver, we recommend starting with the haver website [Haver](haver.scot)
+
+
 
